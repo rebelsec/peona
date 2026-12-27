@@ -1,0 +1,5 @@
+# File yang tidak ikut tayang di website
+exclude:
+  - README.md
+  - "Claude outputs"
+  - client

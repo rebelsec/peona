@@ -1,1356 +1,162 @@
 <!doctype html>
-<html lang="id" translate="no">
-    <head>
-        <meta charset="UTF-8" />
-
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-        <meta name="theme-color" content="#F6EEE8" media="(prefers-color-scheme: light)" />
-
-        <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)" />
-
-        <meta name="robots" content="index, follow" />
-
-        <meta name="author" content="PEONA" />
-
-        <title>PEONA — NAILS BY PUTRI</title>
-
-        <meta
-            name="description"
-            content="PEONA is a refined boutique nail studio in Batam, creating elegant nail artistry and personalized beauty experiences."
-        />
-        <meta name="geo.region" content="ID-KR" />
-
-        <meta name="geo.placename" content="Batam" />
-
-        <meta
-            name="keywords"
-            content="
-    nail studio Batam,
-    nail art Batam,
-    manicure Batam,
-    gel nail Batam,
-    PEONA nails
-    "
-        />
-
-        <meta name="google-site-verification" content="KODE_VERIFIKASI_GOOGLE" />
-        <link rel="canonical" href="https://peona.id/" />
-
-        <!-- =====================================================
-         OPEN GRAPH
-    ====================================================== -->
-
-        <meta property="og:type" content="website" />
-
-        <meta property="og:title" content="PEONA — NAILS BY PUTRI" />
-
-        <meta property="og:description" content="Beauty in every detail. A refined nail experience in Batam." />
-
-        <meta property="og:url" content="https://peona.id/" />
-
-        <meta property="og:site_name" content="PEONA" />
-
-        <meta property="og:image" content="https://peona.id/assets/og-peona.webp" />
-
-        <meta property="og:image:type" content="image/webp" />
-
-        <meta property="og:image:width" content="1200" />
-
-        <meta property="og:image:height" content="630" />
-
-        <meta property="og:image:alt" content="PEONA nail artistry" />
-
-        <!-- =====================================================
-         TWITTER / X
-    ====================================================== -->
-
-        <meta name="twitter:card" content="summary_large_image" />
-
-        <meta name="twitter:title" content="PEONA — NAILS BY PUTRI" />
-
-        <meta name="twitter:description" content="Beauty in every detail." />
-
-        <meta name="twitter:image" content="https://peona.id/assets/homepage.mp4" />
-
-        <!-- =====================================================
-         FAVICON
-    ====================================================== -->
-
-        <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-
-        <link rel="apple-touch-icon" href="assets/favicon.svg" />
-
-        <!-- =====================================================
-         FONTS
-    ====================================================== -->
-
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-        <link
-            rel="preload"
-            as="style"
-            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap"
-        />
-        <link rel="dns-prefetch" href="//fonts.googleapis.com" />
-
-        <link rel="dns-prefetch" href="//fonts.gstatic.com" />
-        <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-        <script>
-            (function () {
-                const savedTheme = localStorage.getItem("peona-theme");
-
-                const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-
-                if (savedTheme === "dark" || (!savedTheme && prefersDark)) {
-                    document.documentElement.classList.add("dark-preload");
-                }
-            })();
-        </script>
-
-        <link rel="stylesheet" href="css/style.css" />
-
-        <!-- =====================================================
-         STRUCTURED DATA
-    ====================================================== -->
-
-        <script type="application/ld+json">
-
-            {
-                "@context": "https://schema.org",
-                "@type": "BeautySalon",
-                "name": "PEONA",
-                "alternateName": "PEONA — NAILS BY PUTRI",
-                "description": "Premium boutique nail studio in Batam.",
-                "url": "https://peona.id/",
-                "image": "https://peona.id/assets/og-peona.webp",
-                "priceRange": "$$$",
-                "telephone": "+62XXXXXXXXXX",
-                "openingHoursSpecification": {
-                    "@type":"OpeningHoursSpecification",
-                    "dayOfWeek":[
-                    "Monday",
-                    "Tuesday",
-                    "Wednesday",
-                    "Thursday",
-                    "Friday",
-                    "Saturday"
-                    ],
-                    "opens":"09:00",
-                    "closes":"18:00"
-                }
-                "address": {
-                    "@type": "PostalAddress",
-                    "addressLocality": "Batam",
-                    "addressRegion": "Kepulauan Riau",
-                    "addressCountry": "ID"
-                },
-                "areaServed": {
-                    "@type": "City",
-                    "name": "Batam"
-                }
-            }
-        </script>
-        <script type="application/ld+json">
-            {
-                "@context": "https://schema.org",
-
-                "@type": "FAQPage",
-
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-
-                        "name": "How long does a nail appointment take?",
-
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-
-                            "text": "A nail appointment duration depends on the selected service and design complexity."
-                        }
-                    }
-                ]
-            }
-        </script>
-    </head>
-
-    <body>
-        <!-- =====================================================
-     CUSTOM CURSOR
-====================================================== -->
-
-        <div class="cursor cursor-dot" aria-hidden="true" role="presentation"></div>
-
-        <div class="cursor cursor-outline" aria-hidden="true" role="presentation"></div>
-
-        <!-- =====================================================
-     PRELOADER
-====================================================== -->
-
-        <div class="preloader" aria-hidden="true">
-            <div class="preloader-inner">
-                <div class="preloader-logo">PEONA</div>
-
-                <div class="preloader-sub">NAILS BY PUTRI</div>
-
-                <div class="preloader-progress">
-                    <span></span>
-                </div>
-            </div>
-        </div>
-
-        <!-- =====================================================
-     HEADER
-====================================================== -->
-
-        <header class="site-header" role="banner">
-            <a href="#home" class="site-logo" data-cursor="view"> PEONA </a>
-
-            <nav class="desktop-nav" aria-label="Primary navigation">
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#nail-art">Nail Art</a>
-                <a href="#studio">Studio</a>
-            </nav>
-
-            <div class="header-actions">
-                <a href="#booking" class="header-book" data-cursor="view"> Book an appointment </a>
-
-                <button
-                    class="theme-toggle"
-                    id="themeToggle"
-                    type="button"
-                    aria-label="Toggle dark mode"
-                    aria-pressed="false"
-                    data-cursor="view"
-                >
-                    <span class="theme-icon theme-sun">☼</span>
-                    <span class="theme-icon theme-moon">◐</span>
-                </button>
-            </div>
-
-            <button
-                class="menu-toggle"
-                aria-label="Open navigation"
-                aria-expanded="false"
-                aria-controls="mobileNavigation"
-            >
-                <span></span>
-                <span></span>
-            </button>
-        </header>
-
-        <!-- =====================================================
-     MOBILE NAV
-====================================================== -->
-
-        <div class="mobile-navigation" id="mobileNavigation">
-            <div class="mobile-nav-inner">
-                <span class="mobile-nav-label"> MENU </span>
-
-                <a href="#about"> About </a>
-
-                <a href="#services"> Services </a>
-
-                <a href="#nail-art"> Nail Art </a>
-
-                <a href="#studio"> Studio </a>
-
-                <a href="#booking"> Book an appointment </a>
-            </div>
-        </div>
-
-        <main>
-            <!-- =====================================================
-     HERO
-====================================================== -->
-
-            <section class="hero" id="home" aria-labelledby="heroTitle">
-                <div class="hero-copy">
-                    <span class="eyebrow"> BATAM · INDONESIA </span>
-
-                    <h1 class="hero-title" class="hero-title" data-parallax="0.035">
-                        Beauty
-
-                        <span> in every </span>
-
-                        detail.
-                    </h1>
-
-                    <p class="hero-description">
-                        A refined nail experience shaped by thoughtful artistry, personal attention, and timeless
-                        aesthetics.
-                    </p>
-
-                    <a href="#nail-art" class="under-link" data-cursor="view">
-                        Explore the artistry
-
-                        <span> ↗ </span>
-                    </a>
-                </div>
-
-                <div class="hero-visual">
-                    <div class="hero-frame">
-                        <video
-                            class="hero-video"
-                            autoplay
-                            muted
-                            loop
-                            playsinline
-                            preload="metadata"
-                            poster="assets/homepage.mp4"
-                            fetchpriority="high"
-                            aria-label="PEONA signature nail artistry"
-                        >
-                            <source src="assets/homepage.mp4" type="video/mp4" />
-                            Browser Anda tidak mendukung video.
-                        </video>
-
-                        <div class="hero-overlay" aria-hidden="true"></div>
-
-                        <div class="hero-image-meta">
-                            <span> PEONA </span>
-
-                            <span> NAILS BY PUTRI </span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="hero-stamp">EST. 2026</div>
-
-                <div class="hero-scroll">
-                    SCROLL
-
-                    <span> ↓ </span>
-                </div>
-            </section>
-
-            <!-- =====================================================
-     ABOUT
-====================================================== -->
-
-            <section class="about section" id="about">
-                <div class="section-marker">01 — THE PEONA EXPERIENCE</div>
-
-                <div class="about-grid">
-                    <div class="about-heading reveal">
-                        <h2>
-                            Quiet luxury,
-
-                            <em> made personal. </em>
-                        </h2>
-                    </div>
-
-                    <div class="about-content reveal">
-                        <p class="about-lead">
-                            PEONA is a boutique nail studio for women who appreciate beauty in its most considered form.
-                        </p>
-
-                        <p>
-                            Every appointment begins with understanding your style, your mood, and the details that make
-                            you feel most like yourself.
-                        </p>
-
-                        <a href="#services" class="under-link" data-cursor="view">
-                            Discover the experience
-
-                            <span> ↗ </span>
-                        </a>
-                    </div>
-                </div>
-            </section>
-
-            <!-- =====================================================
-     MANIFESTO
-====================================================== -->
-
-            <section class="manifesto">
-                <div class="manifesto-orb" data-parallax="-0.025"></div>
-
-                <div class="manifesto-content reveal">
-                    <span class="eyebrow"> NAILS BY PUTRI </span>
-
-                    <h2>
-                        Refined hands.
-
-                        <em> Quiet confidence. </em>
-                    </h2>
-
-                    <p>Beauty does not need to be loud to be noticed.</p>
-                </div>
-            </section>
-
-            <!-- =====================================================
-     SERVICES
-====================================================== -->
-
-            <section class="services section" id="services">
-                <div class="section-marker">02 — SERVICES</div>
-
-                <div class="services-heading">
-                    <h2>
-                        The art of
-
-                        <em> being polished. </em>
-                    </h2>
-
-                    <p>Thoughtful services designed around beautiful, lasting results.</p>
-                </div>
-
-                <div class="service-grid">
-                    <!-- SERVICE 01 -->
-
-                    <article
-                        class="service-card reveal"
-                        data-service="Signature Manicure"
-                        data-price="Rp XXX.000"
-                        data-duration="60 menit"
-                    >
-                        <div class="service-card-top">
-                            <span> 01 </span>
-
-                            <span class="service-arrow"> ↗ </span>
-                        </div>
-
-                        <div class="service-card-body">
-                            <h3>
-                                Signature
-                                <em>Manicure</em>
-                            </h3>
-
-                            <p>
-                                A refined manicure focused on shape, detail, care, and a clean, impeccably finished
-                                look.
-                            </p>
-                        </div>
-
-                        <div class="service-card-bottom">
-                            <span>
-                                Mulai dari
-                                <strong> Rp XXX.000 </strong>
-                            </span>
-
-                            <span> 60 min </span>
-                        </div>
-                    </article>
-
-                    <!-- SERVICE 02 -->
-
-                    <article
-                        class="service-card reveal"
-                        data-service="Gel & Overlay"
-                        data-price="Rp XXX.000"
-                        data-duration="90 menit"
-                    >
-                        <div class="service-card-top">
-                            <span> 02 </span>
-
-                            <span class="service-arrow"> ↗ </span>
-                        </div>
-
-                        <div class="service-card-body">
-                            <h3>
-                                Gel
-
-                                <em> & Overlay </em>
-                            </h3>
-
-                            <p>
-                                A polished, durable finish that keeps your nails looking refined and beautifully put
-                                together.
-                            </p>
-                        </div>
-
-                        <div class="service-card-bottom">
-                            <span>
-                                Mulai dari
-                                <strong> Rp XXX.000 </strong>
-                            </span>
-
-                            <span> 90 min </span>
-                        </div>
-                    </article>
-
-                    <!-- SERVICE 03 -->
-
-                    <article
-                        class="service-card service-card-featured reveal"
-                        data-service="Custom Nail Art"
-                        data-price="Rp XXX.000"
-                        data-duration="120 menit"
-                    >
-                        <div class="service-card-top">
-                            <span> 03 </span>
-
-                            <span class="service-badge"> SIGNATURE </span>
-                        </div>
-
-                        <div class="service-card-body">
-                            <h3>
-                                Custom
-
-                                <em> Nail Art </em>
-                            </h3>
-
-                            <p>
-                                Personalized nail compositions inspired by your personality, wardrobe, mood, or
-                                occasion.
-                            </p>
-                        </div>
-
-                        <div class="service-card-bottom">
-                            <span>
-                                Mulai dari
-                                <strong> Rp XXX.000 </strong>
-                            </span>
-
-                            <span> 120 min </span>
-                        </div>
-                    </article>
-
-                    <!-- SERVICE 04 -->
-
-                    <article
-                        class="service-card reveal"
-                        data-service="Bridal & Occasion"
-                        data-price="Rp XXX.000"
-                        data-duration="120 menit"
-                    >
-                        <div class="service-card-top">
-                            <span> 04 </span>
-
-                            <span class="service-arrow"> ↗ </span>
-                        </div>
-
-                        <div class="service-card-body">
-                            <h3>
-                                Bridal
-
-                                <em> & Occasion </em>
-                            </h3>
-
-                            <p>
-                                Soft and sophisticated sets created for weddings, events, celebrations, and meaningful
-                                moments.
-                            </p>
-                        </div>
-
-                        <div class="service-card-bottom">
-                            <span>
-                                Mulai dari
-                                <strong> Rp XXX.000 </strong>
-                            </span>
-
-                            <span> 120 min </span>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <!-- =====================================================
-     NAIL ART HERO
-====================================================== -->
-
-            <section class="nail-art" id="nail-art">
-                <div class="nail-art-header">
-                    <div class="section-marker">03 — NAIL ART</div>
-
-                    <div class="nail-art-intro reveal">
-                        <span class="eyebrow"> THE PEONA SIGNATURE </span>
-
-                        <h2>
-                            Art,
-
-                            <em> at your fingertips. </em>
-                        </h2>
-
-                        <p>
-                            From barely-there elegance to expressive editorial details, every set begins with an idea.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- =================================================
-         FEATURED ART
-    ================================================== -->
-
-                <div class="featured-art">
-                    <div class="featured-art-media reveal" data-parallax="0.018">
-                        <!-- FOTO ASLI PEONA -->
-
-                        <img
-                            class="zoomable-image"
-                            src="assets/nail-01.avif"
-                            alt="PEONA Champagne Veil nail art"
-                            loading="lazy"
-                            decoding="async"
-                            decoding="async"
-                        />
-
-                        <div class="featured-art-counter">01 / 06</div>
-
-                        <div class="featured-art-label">SIGNATURE SERIES</div>
-                    </div>
-
-                    <div class="featured-art-copy reveal">
-                        <span class="art-kicker"> 01 — SIGNATURE SERIES </span>
-
-                        <h3>
-                            Champagne
-
-                            <em> Veil </em>
-                        </h3>
-
-                        <p>
-                            A soft champagne composition with delicate reflective details. Quiet enough for every day,
-                            distinctive enough to be remembered.
-                        </p>
-
-                        <div class="art-details">
-                            <div>
-                                <span> STYLE </span>
-
-                                <strong> Minimal · Elegant </strong>
-                            </div>
-
-                            <div>
-                                <span> FINISH </span>
-
-                                <strong> High Gloss </strong>
-                            </div>
-
-                            <div>
-                                <span> MOOD </span>
-
-                                <strong> Soft · Refined </strong>
-                            </div>
-                        </div>
-
-                        <a href="#booking" class="under-link" data-cursor="view">
-                            Create your set
-
-                            <span> ↗ </span>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- =================================================
-     EDITORIAL GALLERY
-================================================== -->
-
-                <div class="editorial-gallery">
-                    <div class="editorial-item editorial-item-large reveal">
-                        <div class="editorial-image">
-                            <img
-                                class="zoomable-image"
-                                src="assets/nail-02.avif"
-                                alt="Close-up of Hand with Stylish Red Manicure"
-                                loading="lazy"
-                                decoding="async"
-                            />
-                        </div>
-
-                        <div class="editorial-caption">
-                            <span> 02 </span>
-
-                            <strong> Red Manicure </strong>
-                        </div>
-                    </div>
-
-                    <div class="editorial-item reveal">
-                        <div class="editorial-image">
-                            <img
-                                class="zoomable-image"
-                                src="assets/nail-03.avif"
-                                alt="PEONA Custom Press On"
-                                loading="lazy"
-                                decoding="async"
-                            />
-                        </div>
-
-                        <div class="editorial-caption">
-                            <span> 03 </span>
-
-                            <strong> Custom Press On </strong>
-                        </div>
-                    </div>
-
-                    <div class="editorial-item reveal">
-                        <div class="editorial-image">
-                            <img
-                                class="zoomable-image"
-                                src="assets/nail-04.avif"
-                                alt="PEONA Editorial Nude nail art"
-                                loading="lazy"
-                                decoding="async"
-                            />
-                        </div>
-
-                        <div class="editorial-caption">
-                            <span> 04 </span>
-
-                            <strong> Editorial Nude </strong>
-                        </div>
-                    </div>
-
-                    <div class="editorial-item editorial-item-wide reveal">
-                        <div class="editorial-image">
-                            <img
-                                class="zoomable-image"
-                                src="assets/nail-05.avif"
-                                alt="PEONA After Hours nail art"
-                                loading="lazy"
-                                decoding="async"
-                            />
-                        </div>
-
-                        <div class="editorial-caption">
-                            <span> 05 </span>
-
-                            <strong> After Hours </strong>
-                        </div>
-                    </div>
-
-                    <div class="editorial-item editorial-item-last reveal">
-                        <div class="editorial-image">
-                            <img
-                                class="zoomable-image"
-                                src="assets/nail-06.avif"
-                                alt="PEONA private nail art collection"
-                                loading="lazy"
-                                decoding="async"
-                            />
-                        </div>
-
-                        <div class="editorial-caption">
-                            <span> 06 </span>
-
-                            <strong> Private Collection </strong>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="nail-art-footer">
-                    <p>Each design can be adapted to your preferred shape, length, palette, and occasion.</p>
-
-                    <a href="#booking" class="under-link" data-cursor="view">
-                        Discuss your design
-
-                        <span> ↗ </span>
-                    </a>
-                </div>
-            </section>
-
-            <!-- =====================================================
-     EDITORIAL QUOTE
-====================================================== -->
-
-            <section class="editorial-quote">
-                <div class="quote-symbol">“</div>
-
-                <blockquote class="reveal">Beauty does not need to be loud to be noticed.</blockquote>
-
-                <span> PEONA STUDIO </span>
-            </section>
-
-            <!-- =====================================================
-     STUDIO
-====================================================== -->
-
-            <section class="studio section" id="studio">
-                <div class="section-marker">04 — THE STUDIO</div>
-
-                <div class="studio-grid">
-                    <div class="studio-media reveal">
-                        <img
-                            src="assets/studio.avif"
-                            alt="PEONA boutique nail studio"
-                            loading="lazy"
-                            decoding="async"
-                        />
-                    </div>
-
-                    <div class="studio-copy reveal">
-                        <span class="eyebrow"> A SPACE TO SLOW DOWN </span>
-
-                        <h2>
-                            Your little
-
-                            <em> escape. </em>
-                        </h2>
-
-                        <p>
-                            PEONA was created as more than a place to have your nails done. It is a quiet space to
-                            pause, reset, and leave feeling beautifully put together.
-                        </p>
-
-                        <div class="studio-meta">
-                            <div>
-                                <span> LOCATION </span>
-
-                                <strong> Batam, Indonesia </strong>
-                            </div>
-
-                            <div>
-                                <span> EXPERIENCE </span>
-
-                                <strong> Private · Personal · Refined </strong>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- =====================================================
-     INSTAGRAM
-====================================================== -->
-
-            <section class="instagram section">
-                <div class="section-marker">05 — @PEONA.NAILS</div>
-
-                <div class="instagram-heading reveal">
-                    <h2>
-                        Follow the
-
-                        <em> details. </em>
-                    </h2>
-
-                    <a
-                        href="https://instagram.com/peona.nails"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="under-link"
-                        data-cursor="view"
-                    >
-                        @peona.nails
-
-                        <span> ↗ </span>
-                    </a>
-                </div>
-
-                <div class="instagram-grid">
-                    <a href="https://instagram.com/peona.nails" target="_blank" class="instagram-item reveal">
-                        <img src="assets/instagram-01.avif" alt="PEONA on Instagram" loading="lazy" decoding="async" />
-
-                        <span> ↗ </span>
-                    </a>
-
-                    <a href="https://instagram.com/peona.nails" target="_blank" class="instagram-item reveal">
-                        <img
-                            src="assets/instagram-02.avif"
-                            alt="PEONA nail art on Instagram"
-                            loading="lazy"
-                            decoding="async"
-                        />
-
-                        <span> ↗ </span>
-                    </a>
-
-                    <a href="https://instagram.com/peona.nails" target="_blank" class="instagram-item reveal">
-                        <img
-                            src="assets/instagram-03.avif"
-                            alt="PEONA beauty editorial"
-                            loading="lazy"
-                            decoding="async"
-                        />
-
-                        <span> ↗ </span>
-                    </a>
-
-                    <a href="https://instagram.com/peona.nails" target="_blank" class="instagram-item reveal">
-                        <img src="assets/instagram-04.avif" alt="PEONA manicure" loading="lazy" decoding="async" />
-
-                        <span> ↗ </span>
-                    </a>
-
-                    <a href="https://instagram.com/peona.nails" target="_blank" class="instagram-item reveal">
-                        <img src="assets/instagram-05.avif" alt="PEONA nail studio" loading="lazy" decoding="async" />
-
-                        <span> ↗ </span>
-                    </a>
-                </div>
-            </section>
-
-            <!-- =====================================================
-     TESTIMONIALS
-====================================================== -->
-
-            <section class="testimonials section">
-                <div class="section-marker">06 — CLIENT NOTES</div>
-
-                <div class="testimonials-header reveal">
-                    <div>
-                        <span class="eyebrow"> WORDS FROM PEONA CLIENTS </span>
-
-                        <h2>
-                            Beautiful
-                            <em>words.</em>
-                        </h2>
-                    </div>
-
-                    <p>A few notes from women who have experienced the PEONA touch.</p>
-                </div>
-
-                <div class="testimonial-stage">
-                    <button type="button" class="testimonial-arrow testimonial-prev" aria-label="Previous testimonial">
-                        ←
-                    </button>
-
-                    <div class="testimonial-viewport">
-                        <!--
-                GANTI DENGAN TESTIMONIAL ASLI PEONA.
-                Jangan menggunakan review fiktif saat production.
-            -->
-
-                        <article class="testimonial active">
-                            <div class="testimonial-index">01 / 03</div>
-
-                            <div class="testimonial-quote">
-                                <span class="quote-small"> “ </span>
-
-                                <blockquote>
-                                    “A beautiful placeholder for the first real client testimonial.”
-                                </blockquote>
-                            </div>
-
-                            <div class="testimonial-author">
-                                <strong> Adiratna </strong>
-
-                                <span> PEONA CLIENT </span>
-                            </div>
-                        </article>
-
-                        <article class="testimonial">
-                            <div class="testimonial-index">02 / 03</div>
-
-                            <div class="testimonial-quote">
-                                <span class="quote-small"> “ </span>
-
-                                <blockquote>
-                                    “Replace this text with an authentic review that reflects the PEONA experience.”
-                                </blockquote>
-                            </div>
-
-                            <div class="testimonial-author">
-                                <strong> Saraswati </strong>
-
-                                <span> PEONA CLIENT </span>
-                            </div>
-                        </article>
-
-                        <article class="testimonial">
-                            <div class="testimonial-index">03 / 03</div>
-
-                            <div class="testimonial-quote">
-                                <span class="quote-small"> “ </span>
-
-                                <blockquote>
-                                    “Short, personal words will feel much more premium here than a generic five-star
-                                    review.”
-                                </blockquote>
-                            </div>
-
-                            <div class="testimonial-author">
-                                <strong> Wulan </strong>
-
-                                <span> PEONA CLIENT </span>
-                            </div>
-                        </article>
-                    </div>
-
-                    <button type="button" class="testimonial-arrow testimonial-next" aria-label="Next testimonial">
-                        →
-                    </button>
-                </div>
-
-                <div class="testimonial-progress">
-                    <span class="progress-current"> 01 </span>
-
-                    <div class="progress-line">
-                        <span></span>
-                    </div>
-
-                    <span class="progress-total"> 03 </span>
-                </div>
-            </section>
-
-            <!-- =====================================================
-     FAQ
-====================================================== -->
-
-            <section class="faq section" id="faq">
-                <div class="section-marker">07 — FREQUENTLY ASKED</div>
-
-                <div class="faq-grid">
-                    <div class="faq-intro reveal">
-                        <span class="eyebrow"> BEFORE YOUR APPOINTMENT </span>
-
-                        <h2>
-                            A few
-                            <em>answers.</em>
-                        </h2>
-
-                        <p>Everything you need to know before visiting PEONA.</p>
-
-                        <a href="#booking" class="under-link" data-cursor="view">
-                            Ready to book
-                            <span>↗</span>
-                        </a>
-                    </div>
-
-                    <div class="faq-list">
-                        <!-- FAQ 01 -->
-
-                        <div class="faq-item reveal">
-                            <button class="faq-question" type="button" aria-expanded="false">
-                                <span> How long does an appointment take? </span>
-
-                                <span class="faq-icon"> + </span>
-                            </button>
-
-                            <div class="faq-answer">
-                                <div>
-                                    Appointment duration depends on the selected service and complexity of the nail art.
-
-                                    <br /><br />
-
-                                    The estimated duration will be shown when you make your booking.
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- FAQ 02 -->
-
-                        <div class="faq-item reveal">
-                            <button class="faq-question" type="button" aria-expanded="false">
-                                <span> Can I bring a nail art reference? </span>
-
-                                <span class="faq-icon"> + </span>
-                            </button>
-
-                            <div class="faq-answer">
-                                <div>
-                                    Absolutely.
-
-                                    <br /><br />
-
-                                    You are welcome to share references, colors, shapes, textures, or mood images that
-                                    inspire your desired look.
-
-                                    <br /><br />
-
-                                    We will use them as a starting point and personalize the final design for you.
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- FAQ 03 -->
-
-                        <div class="faq-item reveal">
-                            <button class="faq-question" type="button" aria-expanded="false">
-                                <span> Do I need to make an appointment? </span>
-
-                                <span class="faq-icon"> + </span>
-                            </button>
-
-                            <div class="faq-answer">
-                                <div>
-                                    Appointments are recommended so we can prepare your preferred service and dedicate
-                                    enough time to your session.
-
-                                    <br /><br />
-
-                                    Walk-in availability may vary.
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- FAQ 04 -->
-
-                        <div class="faq-item reveal">
-                            <button class="faq-question" type="button" aria-expanded="false">
-                                <span> Can I request a custom design? </span>
-
-                                <span class="faq-icon"> + </span>
-                            </button>
-
-                            <div class="faq-answer">
-                                <div>
-                                    Yes.
-
-                                    <br /><br />
-
-                                    Custom nail art can be discussed before your appointment based on your preferred
-                                    shape, length, palette, finish, and occasion.
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- FAQ 05 -->
-
-                        <div class="faq-item reveal">
-                            <button class="faq-question" type="button" aria-expanded="false">
-                                <span> How does booking work? </span>
-
-                                <span class="faq-icon"> + </span>
-                            </button>
-
-                            <div class="faq-answer">
-                                <div>
-                                    Start by choosing your preferred service and appointment details.
-
-                                    <br /><br />
-
-                                    Your request will then be sent through WhatsApp for confirmation from PEONA.
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- FAQ 06 -->
-
-                        <div class="faq-item reveal">
-                            <button class="faq-question" type="button" aria-expanded="false">
-                                <span> Can I change my appointment? </span>
-
-                                <span class="faq-icon"> + </span>
-                            </button>
-
-                            <div class="faq-answer">
-                                <div>
-                                    Please contact PEONA as early as possible if you need to reschedule.
-
-                                    <br /><br />
-
-                                    Availability for a new time depends on the studio schedule.
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- =====================================================
-     LOCATION
-====================================================== -->
-
-            <section class="location">
-                <div class="location-map">
-                    <iframe
-                        title="PEONA location in Batam"
-                        src="https://www.google.com/maps?q=Batam%2C%20Kepulauan%20Riau&output=embed"
-                        loading="lazy"
-                        decoding="async"
-                        referrerpolicy="no-referrer-when-downgrade"
-                        allowfullscreen
-                    ></iframe>
-                </div>
-
-                <div class="location-copy">
-                    <span class="eyebrow"> FIND PEONA </span>
-
-                    <h2>
-                        Come
-
-                        <em> as you are. </em>
-                    </h2>
-
-                    <p>A quiet beauty space in Batam, created for beautiful details and unhurried moments.</p>
-
-                    <div class="location-details">
-                        <span> STUDIO </span>
-
-                        <strong> Batam, Kepulauan Riau </strong>
-
-                        <!--
-                GANTI DENGAN ALAMAT STUDIO SEBENARNYA
-            -->
-
-                        <small> Full address available via booking. </small>
-                    </div>
-
-                    <a
-                        href="https://www.google.com/maps/search/?api=1&query=PEONA%20Batam"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="under-link"
-                        data-cursor="view"
-                    >
-                        Open in Google Maps
-
-                        <span> ↗ </span>
-                    </a>
-                </div>
-            </section>
-
-            <!-- =====================================================
-     BOOKING
-====================================================== -->
-
-            <section class="booking" id="booking">
-                <div class="booking-inner">
-                    <div class="booking-intro reveal">
-                        <span class="eyebrow"> 06 — APPOINTMENTS </span>
-
-                        <h2>
-                            Your nails.
-
-                            <em> Your moment. </em>
-                        </h2>
-
-                        <p>Tell us what you're looking for. We'll take care of the details.</p>
-                    </div>
-
-                    <button type="button" class="booking-button" id="openBooking" data-cursor="view">
-                        Start your booking
-
-                        <span> ↗ </span>
-                    </button>
-                </div>
-            </section>
-        </main>
-
-        <!-- =====================================================
-     BOOKING MODAL
-====================================================== -->
-
-        <div class="booking-modal" id="bookingModal" aria-hidden="true">
-            <div class="booking-modal-backdrop"></div>
-
-            <div class="booking-modal-panel" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
-                <button type="button" class="modal-close" id="closeBooking" aria-label="Close booking">×</button>
-
-                <div class="modal-heading">
-                    <span class="eyebrow"> APPOINTMENT REQUEST </span>
-
-                    <h2 id="bookingTitle">
-                        Let's make it
-
-                        <em> personal. </em>
-                    </h2>
-                </div>
-
-                <form class="booking-form" id="bookingForm">
-                    <div class="form-grid">
-                        <label class="form-field">
-                            <span> NAME </span>
-
-                            <input type="text" name="name" placeholder="Your name" required />
-                        </label>
-
-                        <label class="form-field">
-                            <span> WHATSAPP </span>
-
-                            <input type="tel" name="phone" placeholder="08xxxxxxxxxx" required />
-                        </label>
-
-                        <label class="form-field full">
-                            <span> SERVICE </span>
-
-                            <select name="service" id="bookingService" required>
-                                <option value="">Select a service</option>
-
-                                <option value="Signature Manicure">Signature Manicure</option>
-
-                                <option value="Gel & Overlay">Gel & Overlay</option>
-
-                                <option value="Custom Nail Art">Custom Nail Art</option>
-
-                                <option value="Bridal & Occasion">Bridal & Occasion</option>
-                            </select>
-                        </label>
-
-                        <label class="form-field">
-                            <span> DATE </span>
-
-                            <input type="date" name="date" id="bookingDate" required />
-                        </label>
-
-                        <label class="form-field">
-                            <span> PREFERRED TIME </span>
-
-                            <select name="time" required>
-                                <option value="">Choose time</option>
-
-                                <option>09:00</option>
-
-                                <option>10:30</option>
-
-                                <option>12:00</option>
-
-                                <option>13:30</option>
-
-                                <option>15:00</option>
-
-                                <option>16:30</option>
-
-                                <option>18:00</option>
-                            </select>
-                        </label>
-
-                        <label class="form-field full">
-                            <span> NOTES </span>
-
-                            <textarea
-                                name="notes"
-                                rows="4"
-                                placeholder="Tell us about your preferred shape, color, nail art, occasion, or anything else."
-                            ></textarea>
-                        </label>
-                    </div>
-
-                    <div class="booking-summary">
-                        <span> APPOINTMENT REQUEST </span>
-
-                        <strong id="selectedService"> Select a service </strong>
-                    </div>
-
-                    <button type="submit" class="submit-booking" data-cursor="view">
-                        Continue to WhatsApp
-
-                        <span> ↗ </span>
-                    </button>
-
-                    <p class="booking-note">Your request will be sent to PEONA via WhatsApp for confirmation.</p>
-                </form>
-            </div>
-        </div>
-
-        <!-- =====================================================
-     FOOTER
-====================================================== -->
-
-        <footer>
-            <div class="footer-top">
-                <div class="footer-logo">PEONA</div>
-
-                <div class="footer-side">
-                    <span> NAILS BY PUTRI </span>
-
-                    <p>Beauty in every detail.</p>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <span> © <span id="year"></span> PEONA Studio </span>
-
-                <a href="#home"> Back to top ↑ </a>
-
-                <span> Batam · Indonesia </span>
-            </div>
-        </footer>
-
-        <!-- =====================================================
-     IMAGE LIGHTBOX
-====================================================== -->
-
-        <div class="image-lightbox" aria-hidden="true" role="dialog" aria-modal="true">
-            <button class="lightbox-close" aria-label="Close image">×</button>
-
-            <img class="lightbox-image" src="" alt="" />
-        </div>
-
-        <script src="js/main.js"></script>
-    </body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nail Art Studio in Batam | PEONA, Nails by Putri</title>
+<meta name="description" content="PEONA is a boutique nail art studio in Batam. Gel nails, manicures, custom nail art and bridal sets by Putri. Design your set and book on WhatsApp.">
+<link rel="canonical" href="https://peona.id/">
+<link rel="alternate" hreflang="en" href="https://peona.id/">
+<link rel="alternate" hreflang="id" href="https://peona.id/id/">
+<link rel="alternate" hreflang="x-default" href="https://peona.id/">
+<meta name="theme-color" content="#F6EEE8">
+<meta name="geo.region" content="ID-KR">
+<meta name="geo.placename" content="Batam">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:site_name" content="PEONA">
+<meta property="og:title" content="Nail Art Studio in Batam | PEONA, Nails by Putri">
+<meta property="og:description" content="PEONA is a boutique nail art studio in Batam. Gel nails, manicures, custom nail art and bridal sets by Putri. Design your set and book on WhatsApp.">
+<meta property="og:url" content="https://peona.id/">
+<meta property="og:image" content="https://peona.id/assets/og-peona.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PEONA logo beside cream almond nails with red dots">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/ikon-64.png">
+<link rel="apple-touch-icon" href="assets/ikon-180.png">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/libre-caslon-display-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/karya/potong-titik.webp" imagesrcset="assets/karya/potong-titik-kecil.webp 640w, assets/karya/potong-titik.webp 1086w" imagesizes="(max-width:1000px) 50vw, 75vh" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css?v=7">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://peona.id/#website", "url": "https://peona.id/", "name": "PEONA", "alternateName": "PEONA Nails by Putri", "inLanguage": ["en", "id"], "publisher": {"@id": "https://peona.id/#studio"}}, {"@type": "NailSalon", "@id": "https://peona.id/#studio", "name": "PEONA", "alternateName": "PEONA Nails by Putri", "slogan": "Beauty in every detail.", "description": "PEONA is a boutique nail art studio in Batam. Gel nails, manicures, custom nail art and bridal sets by Putri. Design your set and book on WhatsApp.", "url": "https://peona.id/", "logo": "https://peona.id/assets/ikon-180.png", "image": ["https://peona.id/assets/og-peona.jpg", "https://peona.id/assets/karya/susu-1.webp", "https://peona.id/assets/karya/titik-2.webp"], "telephone": "+6282173617200", "currenciesAccepted": "IDR", "sameAs": ["https://instagram.com/peona.nails"], "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "18:00"}, "address": {"@type": "PostalAddress", "addressLocality": "Batam", "addressRegion": "Kepulauan Riau", "addressCountry": "ID"}, "areaServed": {"@type": "City", "name": "Batam"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Signature Manicure", "description": "Shaping, cuticle care and a clean finish."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gel & Overlay", "description": "A glossy gel layer that lasts longer on your natural nails."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Custom Nail Art", "description": "A composition shaped by your personality, wardrobe, mood or occasion."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Bridal & Occasion", "description": "Soft and graceful, for weddings and meaningful days."}}]}}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How long does an appointment take?", "acceptedAnswer": {"@type": "Answer", "text": "Between 60 and 120 minutes, depending on the service and how detailed the design is."}}, {"@type": "Question", "name": "Can I bring a reference photo?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send photos, colours or shapes you like. We use them as a starting point and adapt them to your hands."}}, {"@type": "Question", "name": "Do I need an appointment?", "acceptedAnswer": {"@type": "Answer", "text": "It is best to book so your session is not rushed. Walk-ins depend on that day’s schedule."}}, {"@type": "Question", "name": "Can I request my own design?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We talk through shape, length, colour and occasion on WhatsApp before you come in."}}, {"@type": "Question", "name": "How does booking work?", "acceptedAnswer": {"@type": "Answer", "text": "Fill in the form below. It opens as a WhatsApp message, you send it, and PEONA confirms the time."}}, {"@type": "Question", "name": "What if I need to reschedule?", "acceptedAnswer": {"@type": "Answer", "text": "Let us know on WhatsApp as early as you can. The new time depends on what is still open."}}, {"@type": "Question", "name": "How do I care for my set?", "acceptedAnswer": {"@type": "Answer", "text": "Use cuticle oil daily, wear gloves for washing up and cleaning, and avoid using your nails as tools. If one lifts or cracks, message us on WhatsApp."}}, {"@type": "Question", "name": "Can I take gel off myself?", "acceptedAnswer": {"@type": "Answer", "text": "Please do not peel it, as layers of your natural nail can come away with it. Book a visit and we will remove it gently."}}]}]}</script>
+</head>
+
+<body>
+<a class="skip" href="#isi">Skip to content</a>
+
+<header class="bar" id="bar">
+  <a class="mark" href="#atas"><img src="assets/logo-peona.webp" width="1000" height="396" alt="PEONA, Nails by Putri"></a>
+  <nav id="menu" aria-label="Main menu">
+    <a href="#karya">Work</a>
+    <a href="#rancang">Design a set</a>
+    <a href="#layanan">Services</a>
+    <a href="#janji">Book a visit</a>
+  </nav>
+  <div class="tools">
+    <a id="bahasa" lang="id" hreflang="id" href="id/" aria-label="ID, Bahasa Indonesia">ID</a>
+    <button type="button" id="buka-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main id="isi">
+  <section class="hero" id="atas" aria-labelledby="judul">
+    <canvas class="satin" id="satin" aria-hidden="true"></canvas>
+    <h1 id="judul" lang="en"><span class="b b1"><span>Beauty</span></span> <span class="b b2"><span>in every</span></span> <span class="b b3"><span>detail.</span></span></h1>
+    <img class="tangan" src="assets/karya/potong-titik.webp" srcset="assets/karya/potong-titik-kecil.webp 640w, assets/karya/potong-titik.webp 1086w" sizes="(max-width:1000px) 50vw, 75vh" width="1086" height="1448" fetchpriority="high" alt="Two hands with cream almond nails and red dots, by Putri">
+    <div class="hero-kaki">
+      <p>A quiet nail art studio in Batam, by Putri.</p>
+      <a class="btn btn-solid" href="#janji">Book a visit</a>
+    </div>
+  </section>
+
+  <section class="kata" aria-label="About PEONA">
+    <p>Every visit begins with your style, your mood and the details that feel most like you.</p>
+  </section>
+
+  <section class="karya" id="karya" aria-labelledby="j-karya">
+    <div class="k-kepala"><h2 id="j-karya">Putri’s work</h2><p><span>More sets on Instagram,</span> <a class="link" href="https://instagram.com/peona.nails" target="_blank" rel="noopener">@peona.nails</a></p></div>
+
+    <article class="lembar l-foto" data-karya="susu">
+      <button type="button" class="zoom besar" data-set="susu" aria-label="Enlarge the Milk Pink photo"><img src="assets/karya/susu-1.webp" srcset="assets/karya/susu-1-kecil.webp 560w, assets/karya/susu-1.webp 1086w" sizes="(max-width:1000px) 100vw, 52vw" width="1086" height="1448" alt="Pink nails with white dots and pearl tips on marble" loading="lazy" decoding="async"></button>
+      <div class="l-isi"><div class="txt" id="set-susu"><h3>Milk Pink</h3><p>Sheer pink with fine white dots, fading into a pearl tip.</p><a class="link" href="#janji" data-mirip="Milk Pink">Request a similar set</a></div></div>
+    </article>
+
+    <article class="lembar l-potong" data-karya="pita">
+      <p class="raksasa" aria-hidden="true"><span>Lilac</span> <span>Bow</span></p>
+      <img class="turun" src="assets/karya/potong-pita3.webp" srcset="assets/karya/potong-pita3-kecil.webp 640w, assets/karya/potong-pita3.webp 1086w" sizes="(max-width:1000px) 110vw, 75vh" width="1086" height="1448" loading="lazy" alt="Two hands side by side with pearl lilac nails, bows and raised flowers">
+      <div class="txt" id="set-pita"><h3>Lilac Bow</h3><p>Pearl lilac. A bow and a small flower, on two fingers only.</p><a class="link" href="#janji" data-mirip="Lilac Bow">Request a similar set</a></div>
+    </article>
+
+    <article class="lembar l-foto balik" data-karya="titik">
+      <button type="button" class="zoom besar" data-set="titik" aria-label="Enlarge the Red Dots photo"><img src="assets/karya/titik-2.webp" srcset="assets/karya/titik-2-kecil.webp 560w, assets/karya/titik-2.webp 1086w" sizes="(max-width:1000px) 100vw, 52vw" width="1086" height="1448" alt="Open palms showing cream nails with red dots" loading="lazy" decoding="async"></button>
+      <div class="l-isi"><div class="txt" id="set-titik"><h3>Red Dots</h3><p>Milky cream, tiny red dots and a long almond shape.</p><a class="link" href="#janji" data-mirip="Red Dots">Request a similar set</a></div></div>
+    </article>
+
+  </section>
+
+  <section class="rancang" id="rancang" aria-labelledby="j-rancang">
+    <div class="r-kepala">
+      <h2 id="j-rancang">Design your set</h2>
+      <p>Putri receives this same sketch with your message.</p>
+    </div>
+    <canvas id="kanvas" role="img"></canvas>
+    <form id="alat">
+      <p id="ringkas" aria-live="polite"></p>
+      <div class="tab" role="tablist" aria-label="Options">
+        <button type="button" role="tab" id="t-warna" aria-controls="p-warna" aria-selected="true">Colour</button>
+        <button type="button" role="tab" id="t-motif" aria-controls="p-motif" aria-selected="false" tabindex="-1">Detail</button>
+        <button type="button" role="tab" id="t-bentuk" aria-controls="p-bentuk" aria-selected="false" tabindex="-1">Shape</button>
+        <button type="button" role="tab" id="t-akhir" aria-controls="p-akhir" aria-selected="false" tabindex="-1">Finish</button>
+      </div>
+      <div class="panel" role="tabpanel" id="p-warna" aria-labelledby="t-warna"><div class="opsi warna" id="o-warna" role="radiogroup" aria-labelledby="t-warna"></div></div>
+      <div class="panel" role="tabpanel" id="p-motif" aria-labelledby="t-motif" hidden><div class="opsi" id="o-motif" role="radiogroup" aria-labelledby="t-motif"></div></div>
+      <div class="panel" role="tabpanel" id="p-bentuk" aria-labelledby="t-bentuk" hidden><div class="opsi" id="o-bentuk" role="radiogroup" aria-labelledby="t-bentuk"></div><label class="geser"><span>Length</span><input type="range" id="o-panjang" min="1" max="4" step="1"></label></div>
+      <div class="panel" role="tabpanel" id="p-akhir" aria-labelledby="t-akhir" hidden><div class="opsi" id="o-akhir" role="radiogroup" aria-labelledby="t-akhir"></div></div>
+      <div class="acts"><button type="button" class="btn btn-solid" id="pakai">Book this design</button><button type="button" class="btn btn-line" id="acak">Try another</button></div>
+    </form>
+  </section>
+
+  <section class="layanan" id="layanan" aria-labelledby="j-layanan">
+    <h2 id="j-layanan">Nail services in Batam</h2>
+    <ul><li><a href="#janji" data-layanan="Signature Manicure"><h3>Signature Manicure</h3><p>Shaping, cuticle care and a clean finish.</p><span class="dur">about 60 min</span></a><!-- HARGA: <span class="harga-angka">mulai Rp 000.000</span> --></li><li><a href="#janji" data-layanan="Gel &amp; Overlay"><h3>Gel &amp; Overlay</h3><p>A glossy gel layer that lasts longer on your natural nails.</p><span class="dur">about 90 min</span></a><!-- HARGA: <span class="harga-angka">mulai Rp 000.000</span> --></li><li><a href="#janji" data-layanan="Custom Nail Art"><h3>Custom Nail Art</h3><p>A composition shaped by your personality, wardrobe, mood or occasion.</p><span class="dur">about 120 min</span></a><!-- HARGA: <span class="harga-angka">mulai Rp 000.000</span> --></li><li><a href="#janji" data-layanan="Bridal &amp; Occasion"><h3>Bridal &amp; Occasion</h3><p>Soft and graceful, for weddings and meaningful days.</p><span class="dur">about 120 min</span></a><!-- HARGA: <span class="harga-angka">mulai Rp 000.000</span> --></li></ul>
+    <p class="harga"><span>For prices and advice, Putri is glad to help.</span> <a class="link" href="https://wa.me/6282173617200" target="_blank" rel="noopener">Ask on WhatsApp</a></p>
+  </section>
+
+  <section class="tanya" id="tanya" aria-labelledby="j-tanya">
+    <h2 id="j-tanya">Before your visit</h2>
+    <div><details name="tanya"><summary>How long does an appointment take?</summary><p>Between 60 and 120 minutes, depending on the service and how detailed the design is.</p></details><details name="tanya"><summary>Can I bring a reference photo?</summary><p>Yes. Send photos, colours or shapes you like. We use them as a starting point and adapt them to your hands.</p></details><details name="tanya"><summary>Do I need an appointment?</summary><p>It is best to book so your session is not rushed. Walk-ins depend on that day’s schedule.</p></details><details name="tanya"><summary>Can I request my own design?</summary><p>Yes. We talk through shape, length, colour and occasion on WhatsApp before you come in.</p></details><details name="tanya"><summary>How does booking work?</summary><p>Fill in the form below. It opens as a WhatsApp message, you send it, and PEONA confirms the time.</p></details><details name="tanya"><summary>What if I need to reschedule?</summary><p>Let us know on WhatsApp as early as you can. The new time depends on what is still open.</p></details><details name="tanya"><summary>How do I care for my set?</summary><p>Use cuticle oil daily, wear gloves for washing up and cleaning, and avoid using your nails as tools. If one lifts or cracks, message us on WhatsApp.</p></details><details name="tanya"><summary>Can I take gel off myself?</summary><p>Please do not peel it, as layers of your natural nail can come away with it. Book a visit and we will remove it gently.</p></details></div>
+  </section>
+
+  <section class="janji" id="janji" aria-labelledby="j-janji">
+    <div class="janji-kiri">
+      <h2 id="j-janji">Book a visit</h2>
+      <p>Tell us what you have in mind. Your time is set once PEONA replies on WhatsApp.</p>
+      <dl id="lokasi">
+        <div><dt>Open</dt><dd>Monday to Saturday, 9 am–6 pm</dd></div>
+        <div><dt>Studio</dt><!-- GANTI DENGAN ALAMAT LENGKAP BILA INGIN DITAMPILKAN --><dd><span>Batam, Riau Islands. The full address is shared when you book.</span> <a href="https://www.google.com/maps/search/?api=1&amp;query=PEONA%20Batam" target="_blank" rel="noopener">Open in Google Maps</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/6282173617200" target="_blank" rel="noopener">0821 7361 7200</a></dd></div>
+      </dl>
+    </div>
+    <form id="form" novalidate>
+        <div class="racikan" id="racikan" hidden><canvas id="mini" width="220" height="130" aria-hidden="true"></canvas><div><strong>Your design</strong><span id="racikan-teks"></span></div><button type="button" id="lepas">Remove</button></div>
+        <label class="f"><span>Name</span><input name="nama" autocomplete="name" required></label>
+        <label class="f"><span>WhatsApp number</span><input name="wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="08…" required></label>
+        <label class="f lebar"><span>Service</span><select name="layanan" id="f-layanan" required><option value="">Choose a service</option><option data-menit="60">Signature Manicure</option><option data-menit="90">Gel &amp; Overlay</option><option data-menit="120">Custom Nail Art</option><option data-menit="120">Bridal &amp; Occasion</option></select></label>
+        <label class="f"><span>Date</span><input name="tanggal" id="f-tanggal" type="date" required></label>
+        <label class="f"><span>Time</span><select name="jam" required><option value="">Choose a time</option><option>09.00</option><option>10.30</option><option>12.00</option><option>13.30</option><option>15.00</option><option>16.30</option></select></label>
+        <label class="f lebar"><span>Notes (optional)</span><textarea name="catatan" id="f-catatan" rows="3"></textarea></label>
+        <p class="galat" id="galat" role="alert"></p>
+        <button class="btn btn-solid lebar" type="submit">Continue to WhatsApp</button>
+        <p class="kecil lebar" id="status" role="status"></p>
+      </form>
+  </section>
+</main>
+
+<footer>
+  <img src="assets/logo-peona.webp" width="1000" height="396" alt="PEONA, Nails by Putri" loading="lazy">
+  <div><p>© <span id="tahun">2026</span> PEONA, Batam</p><a href="https://instagram.com/peona.nails" target="_blank" rel="noopener">@peona.nails</a><a href="#atas">Back to top</a></div>
+</footer>
+
+<a class="tempel" id="tempel" href="#janji">Book a visit</a>
+
+<dialog id="besar" aria-label="Photo of the work"><img alt=""><div><p></p><button type="button" class="btn btn-line" id="mundur">Previous</button><button type="button" class="btn btn-line" id="maju">Next</button><button type="button" class="btn btn-line" id="tutup">Close</button></div></dialog>
+
+<script src="js/gsap.min.js" defer></script>
+<script src="js/ScrollTrigger.min.js" defer></script>
+<script src="js/satin.js?v=7" defer></script>
+<script src="js/kuku.js?v=7" defer></script>
+<script src="js/main.js?v=7" defer></script>
+</body>
 </html>
